@@ -6783,6 +6783,10 @@
 		(uuid "1610caad-cf78-419a-8e9a-634afe6a98f8")
 	)
 	(no_connect
+		(at 132.08 110.49)
+		(uuid "1649e69d-9fd2-4ac6-9efb-78cb6812e110")
+	)
+	(no_connect
 		(at 132.08 125.73)
 		(uuid "1816195c-c2c1-49ed-a89b-f473cf192f55")
 	)
@@ -9046,16 +9050,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 110.49) (xy 134.62 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7f2b61e-1dde-4f3b-a30a-da9c470eeb54")
-	)
-	(wire
-		(pts
 			(xy 45.72 115.57) (xy 45.72 118.11)
 		)
 		(stroke
@@ -9393,16 +9387,6 @@
 			(justify left bottom)
 		)
 		(uuid "17d666be-e168-4afb-a6c1-ac73798e1550")
-	)
-	(label "RGB_DATA"
-		(at 134.62 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1ba5ee2a-2e96-4e13-934a-6d0cbacfabbc")
 	)
 	(label "RESET"
 		(at 66.04 115.57 180)
